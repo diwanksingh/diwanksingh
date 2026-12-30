@@ -1,16 +1,14 @@
-## Hi there 👋
+# Hi, I'm Diwank 👋
 
-<!--
-**diwanksingh/diwanksingh** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I build web apps and AI-powered search tools.
 
-Here are some ideas to get you started:
+## Featured projects
+- **[Eyewear Visual Search](https://github.com/diwanksingh/A-1.1_Visual-Similarity-Search-for-Eyewear-)**: find similar frames from a photo using deep learning embeddings
+- **[Textify](https://github.com/diwanksingh/Textify)**: chat app with image sharing and video calls
+- **[Mock-Mate](https://github.com/diwanksingh/Mock-Mate)**: mock interview website
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Tech
+TypeScript · JavaScript · React · Next.js · FastAPI · CLIP · FAISS · Three.js
+
+## Get in touch
+[Portfolio](your-link) · [LinkedIn](your-link) · [Email](mailto:you@example.com)
