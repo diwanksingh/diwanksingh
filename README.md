@@ -1,5 +1,4 @@
-<!-- Header banner -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=220&section=header&text=Diwank%20Singh&fontSize=64&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Software%20Developer%20%7C%20Backend%20%26%20Full-Stack%20Engineer&descSize=20&descAlignY=58" width="100%" alt="Diwank Singh banner" />
+<h1 align="center">Diwank Singh</h1>
 
 <p align="center">
   <a href="https://github.com/diwanksingh">
