@@ -1,21 +1,22 @@
 <!-- Header banner -->
-<img src="assets/header.svg" width="100%" alt="Diwank Singh banner" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=220&section=header&text=Diwank%20Singh&fontSize=64&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Software%20Developer%20%7C%20Backend%20%26%20Full-Stack%20Engineer&descSize=20&descAlignY=58" width="100%" alt="Diwank Singh banner" />
 
 <p align="center">
   <a href="https://github.com/diwanksingh">
-    <img src="assets/typing.svg" alt="Typing intro" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=36BCF7&center=true&vCenter=true&width=650&lines=Software+Developer+%40+Xportel;Spring+Boot+%E2%80%A2+Next.js+%E2%80%A2+Kotlin+%E2%80%A2+FastAPI;Event-driven+systems+and+async+pipelines;AI-powered+visual+search+with+CLIP+%2B+FAISS" alt="Typing intro" />
   </a>
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/diwank-singh-6818b6166"><img src="assets/badges/linkedin-0a66c2-big.svg" alt="LinkedIn" /></a>
-  <a href="mailto:diwank66mehra@gmail.com"><img src="assets/badges/email-d14836-big.svg" alt="Email" /></a>
-  <a href="https://my-portfolio-2-plum.vercel.app"><img src="assets/badges/portfolio-8b5cf6-big.svg" alt="Portfolio" /></a>
+  <a href="https://www.linkedin.com/in/diwank-singh-6818b6166"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="mailto:diwank66mehra@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+  <a href="https://my-portfolio-2-plum.vercel.app"><img src="https://img.shields.io/badge/Portfolio-8B5CF6?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
+  <img src="https://komarev.com/ghpvc/?username=diwanksingh&style=for-the-badge&color=36BCF7&label=Profile+views" alt="Profile views" />
 </p>
 
-<img src="assets/divider.gif" width="100%" alt="divider" />
+<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" alt="divider" />
 
-## <img src="assets/wave.gif" width="30px" alt="wave" /> About me
+## <img src="https://raw.githubusercontent.com/ABSphreak/ABSphreak/master/gifs/Hi.gif" width="30px" alt="wave" /> About me
 
 <table>
 <tr>
@@ -31,12 +32,12 @@
 
 </td>
 <td width="42%" align="center">
-  <img src="assets/coding.gif" width="100%" alt="Developer animation" />
+  <img src="https://user-images.githubusercontent.com/74038190/229223263-cf2e4b07-2615-4f87-9c38-e37600f8381a.gif" width="100%" alt="Developer animation" />
 </td>
 </tr>
 </table>
 
-<img src="assets/divider.gif" width="100%" alt="divider" />
+<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" alt="divider" />
 
 ## 💼 Experience
 
@@ -61,53 +62,53 @@
 | 🕒 | Attendance and payroll portal (Next.js, Node.js, AWS EC2) connected to biometric devices, with leave, on-duty and missed-punch approvals | **493 employees** with real-time punch sync |
 | 🔔 | Push notification pipeline on BullMQ + Redis that sends in 500-token batches to fit FCM's multicast limit | **10,000+ users** per campaign |
 
-<img src="assets/divider.gif" width="100%" alt="divider" />
+<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" alt="divider" />
 
 ## 🛠️ Tech stack
 
 <h4 align="center">💻 Languages</h4>
 <p align="center">
-  <img src="assets/icons/languages.svg" alt="Languages" />
+  <img src="https://skillicons.dev/icons?i=java,kotlin,cpp,py,js,ts&theme=dark" alt="Languages" />
 </p>
 
 <h4 align="center">🧱 Frameworks & libraries</h4>
 <p align="center">
-  <img src="assets/icons/frameworks.svg" alt="Frameworks" />
+  <img src="https://skillicons.dev/icons?i=spring,nodejs,nestjs,express,fastapi,react,nextjs,tailwind,redux,threejs,vite&theme=dark" alt="Frameworks" />
 </p>
 
 <h4 align="center">🗄️ Databases & queues</h4>
 <p align="center">
-  <img src="assets/icons/databases.svg" alt="Databases" />
+  <img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb,redis,firebase&theme=dark" alt="Databases" />
   <br/>
-  <img src="assets/badges/bullmq-e0234e-big.svg" alt="BullMQ" />
+  <img src="https://img.shields.io/badge/BullMQ-E0234E?style=for-the-badge&logo=redis&logoColor=white" alt="BullMQ" />
 </p>
 
 <h4 align="center">☁️ Cloud, tools & AI</h4>
 <p align="center">
-  <img src="assets/icons/tools.svg" alt="Tools" />
+  <img src="https://skillicons.dev/icons?i=aws,vercel,netlify,git,github,postman,androidstudio&theme=dark" alt="Tools" />
   <br/>
-  <img src="assets/badges/react-native-20232a-big.svg" alt="React Native" />
-  <img src="assets/badges/openai-clip-412991-big.svg" alt="CLIP" />
-  <img src="assets/badges/faiss-0467df-big.svg" alt="FAISS" />
-  <img src="assets/badges/mediapipe-0097a7-big.svg" alt="MediaPipe" />
-  <img src="assets/badges/gemini-api-8e75b2-big.svg" alt="Gemini" />
-  <img src="assets/badges/cursor-000000-big.svg" alt="Cursor" />
-  <img src="assets/badges/claude-code-d97757-big.svg" alt="Claude Code" />
+  <img src="https://img.shields.io/badge/React_Native-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React Native" />
+  <img src="https://img.shields.io/badge/OpenAI_CLIP-412991?style=for-the-badge&logo=openai&logoColor=white" alt="CLIP" />
+  <img src="https://img.shields.io/badge/FAISS-0467DF?style=for-the-badge&logo=meta&logoColor=white" alt="FAISS" />
+  <img src="https://img.shields.io/badge/MediaPipe-0097A7?style=for-the-badge&logo=google&logoColor=white" alt="MediaPipe" />
+  <img src="https://img.shields.io/badge/Gemini_API-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white" alt="Gemini" />
+  <img src="https://img.shields.io/badge/Cursor-000000?style=for-the-badge&logo=cursor&logoColor=white" alt="Cursor" />
+  <img src="https://img.shields.io/badge/Claude_Code-D97757?style=for-the-badge&logo=anthropic&logoColor=white" alt="Claude Code" />
 </p>
 
 <h4 align="center">🏗️ Backend engineering</h4>
 <p align="center">
-  <img src="assets/badges/distributed-systems-1e293b-flat.svg" alt="" />
-  <img src="assets/badges/event-driven-architecture-1e293b-flat.svg" alt="" />
-  <img src="assets/badges/async-processing-1e293b-flat.svg" alt="" />
-  <img src="assets/badges/message-queues-1e293b-flat.svg" alt="" />
-  <img src="assets/badges/api-design-1e293b-flat.svg" alt="" />
-  <img src="assets/badges/multi-tenant-architecture-1e293b-flat.svg" alt="" />
-  <img src="assets/badges/database-design-1e293b-flat.svg" alt="" />
-  <img src="assets/badges/fault-tolerant-systems-1e293b-flat.svg" alt="" />
+  <img src="https://img.shields.io/badge/Distributed_Systems-1E293B?style=flat-square" alt="" />
+  <img src="https://img.shields.io/badge/Event--Driven_Architecture-1E293B?style=flat-square" alt="" />
+  <img src="https://img.shields.io/badge/Async_Processing-1E293B?style=flat-square" alt="" />
+  <img src="https://img.shields.io/badge/Message_Queues-1E293B?style=flat-square" alt="" />
+  <img src="https://img.shields.io/badge/API_Design-1E293B?style=flat-square" alt="" />
+  <img src="https://img.shields.io/badge/Multi--Tenant_Architecture-1E293B?style=flat-square" alt="" />
+  <img src="https://img.shields.io/badge/Database_Design-1E293B?style=flat-square" alt="" />
+  <img src="https://img.shields.io/badge/Fault--Tolerant_Systems-1E293B?style=flat-square" alt="" />
 </p>
 
-<img src="assets/divider.gif" width="100%" alt="divider" />
+<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" alt="divider" />
 
 ## 🚀 Featured projects
 
@@ -122,10 +123,10 @@ Upload a photo of glasses and get the closest matches from a **978-frame catalog
 
 🎯 **91% Top-1** · **96% Top-5** accuracy
 
-![Next.js](assets/badges/next-js-000-flat.svg)
-![FastAPI](assets/badges/fastapi-009688-flat.svg)
-![CLIP](assets/badges/clip-412991-flat.svg)
-![FAISS](assets/badges/faiss-0467df-flat.svg)
+![Next.js](https://img.shields.io/badge/-Next.js-000?style=flat-square&logo=nextdotjs)
+![FastAPI](https://img.shields.io/badge/-FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
+![CLIP](https://img.shields.io/badge/-CLIP-412991?style=flat-square&logo=openai)
+![FAISS](https://img.shields.io/badge/-FAISS-0467DF?style=flat-square&logo=meta)
 
 [🔗 Live demo](https://visualsearch3831.netlify.app/)
 
@@ -139,10 +140,10 @@ Instant messaging with image sharing, video call rooms and custom themes. JWT au
 
 <br/>
 
-![React](assets/badges/react-20232a-flat.svg)
-![Node.js](assets/badges/node-js-339933-flat.svg)
-![Socket.io](assets/badges/socket-io-010101-flat.svg)
-![MongoDB](assets/badges/mongodb-47a248-flat.svg)
+![React](https://img.shields.io/badge/-React-20232A?style=flat-square&logo=react)
+![Node.js](https://img.shields.io/badge/-Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
+![Socket.io](https://img.shields.io/badge/-Socket.io-010101?style=flat-square&logo=socketdotio)
+![MongoDB](https://img.shields.io/badge/-MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
 
 </td>
 </tr>
@@ -154,10 +155,10 @@ Instant messaging with image sharing, video call rooms and custom themes. JWT au
 
 Gemini generates interview questions and gives feedback on answers spoken through the webcam with speech-to-text.
 
-![React](assets/badges/react-20232a-flat.svg)
-![TypeScript](assets/badges/typescript-3178c6-flat.svg)
-![Gemini](assets/badges/gemini-8e75b2-flat.svg)
-![Firebase](assets/badges/firebase-ffca28-flat.svg)
+![React](https://img.shields.io/badge/-React-20232A?style=flat-square&logo=react)
+![TypeScript](https://img.shields.io/badge/-TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![Gemini](https://img.shields.io/badge/-Gemini-8E75B2?style=flat-square&logo=googlegemini&logoColor=white)
+![Firebase](https://img.shields.io/badge/-Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black)
 
 [🔗 Live demo](https://mock-mate-three-gilt.vercel.app)
 
@@ -169,10 +170,10 @@ Gemini generates interview questions and gives feedback on answers spoken throug
 
 Sign in to write, edit and read posts with a rich text editor. State in Redux Toolkit, with auth, database and storage on Appwrite.
 
-![React](assets/badges/react-20232a-flat.svg)
-![Redux](assets/badges/redux-764abc-flat.svg)
-![Appwrite](assets/badges/appwrite-fd366e-flat.svg)
-![Tailwind](assets/badges/tailwind-06b6d4-flat.svg)
+![React](https://img.shields.io/badge/-React-20232A?style=flat-square&logo=react)
+![Redux](https://img.shields.io/badge/-Redux-764ABC?style=flat-square&logo=redux&logoColor=white)
+![Appwrite](https://img.shields.io/badge/-Appwrite-FD366E?style=flat-square&logo=appwrite&logoColor=white)
+![Tailwind](https://img.shields.io/badge/-Tailwind-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
 
 </td>
 </tr>
@@ -194,7 +195,7 @@ Sign in to write, edit and read posts with a rich text editor. State in Redux To
 
 </details>
 
-<img src="assets/divider.gif" width="100%" alt="divider" />
+<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" alt="divider" />
 
 ## 🏆 Achievements
 
@@ -204,13 +205,9 @@ Sign in to write, edit and read posts with a rich text editor. State in Redux To
 | 🥈 | **2x hackathon semifinalist**: IIT Kharagpur DS Hackathon, Vrikshaneeti Case Competition |
 | 🌱 | **Open source contributor**: selected for Open Source Connect India 2025 and GSSoC 2025 |
 
-<img src="assets/divider.gif" width="100%" alt="divider" />
+<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" alt="divider" />
 
 ## 📊 GitHub stats
-
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=diwanksingh&style=for-the-badge&color=36BCF7&label=Profile+views" alt="Profile views" />
-</p>
 
 <p align="center">
   <img height="170" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=diwanksingh&theme=tokyonight" alt="GitHub stats" />
@@ -226,4 +223,4 @@ Sign in to write, edit and read posts with a rich text editor. State in Redux To
 </p>
 
 <!-- Footer banner -->
-<img src="assets/footer.svg" width="100%" alt="footer" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,50:203a43,100:0f2027&height=120&section=footer" width="100%" alt="footer" />
